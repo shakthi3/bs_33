@@ -1,0 +1,41 @@
+npm i bootstrap@5.3.8
+
+What is bootstrap?
+npm- node package manager
+CDN - content Delivery Network
+
+
+search node.js
+get node.js -install
+
+node -v for check for version
+npm -v to show the package manager version 
+
+npm i bootstrap@5.3.8
+
+bootstrap version 5.3 to 5.8 is good to use
+
+user defined vs predefined
+
+bootstrap -css framework - used for responsive and mobile-first webpages
+tailwind css - css framework
+react - 
+
+bg- background
+p - padding
+
+
+framework vs library
+
+
+react
+
+npm create vite@latest
+
+w (width) -
+25 50 75 100
+bg -
+primary(blue), secondary(grey color), success(green color),warning(yellow), 
+danger (red color), info(skyblue), dark(black), light(white),muted(light grey)
+mt (margin top)
+mb (margin bottom)
